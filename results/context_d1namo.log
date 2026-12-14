@@ -1,0 +1,51 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  21%|██▏       | 22/103 [00:00<00:01, 78.48it/s]Loading weights:  41%|████      | 42/103 [00:00<00:00, 113.08it/s]Loading weights:  54%|█████▍    | 56/103 [00:00<00:00, 64.80it/s] Loading weights:  66%|██████▌   | 68/103 [00:00<00:00, 74.59it/s]Loading weights:  79%|███████▊  | 81/103 [00:00<00:00, 86.38it/s]Loading weights:  89%|████████▉ | 92/103 [00:01<00:00, 66.06it/s]Loading weights: 100%|██████████| 103/103 [00:01<00:00, 78.54it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+d1namo: 7 patients, 7667 windows, 2737 distinct context sentences
+example: It is night. Glucose is in range and falling slowly. In the last three hours glucose stayed above 70 mg/dL, with low variability. There is no active insulin and a large recent meal. The patient is moderately active and heart rate is about 80 beats per minute.
+patient 1 cgm done
+patient 1 num done
+patient 1 text done
+patient 1 rag done
+patient 1 rag_text done
+patient 2 cgm done
+patient 2 num done
+patient 2 text done
+patient 2 rag done
+patient 2 rag_text done
+patient 4 cgm done
+patient 4 num done
+patient 4 text done
+patient 4 rag done
+patient 4 rag_text done
+patient 5 cgm done
+patient 5 num done
+patient 5 text done
+patient 5 rag done
+patient 5 rag_text done
+patient 6 cgm done
+patient 6 num done
+patient 6 text done
+patient 6 rag done
+patient 6 rag_text done
+patient 7 cgm done
+patient 7 num done
+patient 7 text done
+patient 7 rag done
+patient 7 rag_text done
+patient 8 cgm done
+patient 8 num done
+patient 8 text done
+patient 8 rag done
+patient 8 rag_text done
+              rmse  rmse_low
+variant  h                  
+cgm      30  19.21     10.67
+         60  40.43     27.65
+num      30  21.35     13.64
+         60  42.93     32.49
+rag      30  19.63     11.30
+         60  40.95     30.29
+rag_text 30  19.70     11.14
+         60  40.75     28.92
+text     30  19.15     10.51
+         60  40.15     27.17

@@ -1,0 +1,277 @@
+analysis,setting,h,pid,change
+neighbours per source,2,30,4,-1.0679550170898438
+neighbours per source,2,30,19,-0.630462646484375
+neighbours per source,2,30,20,-0.4212779998779297
+neighbours per source,2,30,24,-0.31859493255615234
+neighbours per source,2,30,25,-0.009992599487304688
+neighbours per source,2,60,4,-2.4375228881835938
+neighbours per source,2,60,19,-1.3167495727539062
+neighbours per source,2,60,20,-1.0192527770996094
+neighbours per source,2,60,24,-1.103240966796875
+neighbours per source,2,60,25,0.19898223876953125
+neighbours per source,4,30,4,-1.0589923858642578
+neighbours per source,4,30,19,-0.7370014190673828
+neighbours per source,4,30,20,-0.5806598663330078
+neighbours per source,4,30,24,-0.3236398696899414
+neighbours per source,4,30,25,-0.03395843505859375
+neighbours per source,4,60,4,-2.5116043090820312
+neighbours per source,4,60,19,-1.5945510864257812
+neighbours per source,4,60,20,-1.2718048095703125
+neighbours per source,4,60,24,-1.1883049011230469
+neighbours per source,4,60,25,0.03136253356933594
+neighbours per source,8,30,4,-1.0020332336425781
+neighbours per source,8,30,19,-0.7878684997558594
+neighbours per source,8,30,20,-0.6653842926025391
+neighbours per source,8,30,24,-0.34405994415283203
+neighbours per source,8,30,25,-0.09640121459960938
+neighbours per source,8,60,4,-2.3325729370117188
+neighbours per source,8,60,19,-1.6622657775878906
+neighbours per source,8,60,20,-1.5122528076171875
+neighbours per source,8,60,24,-1.3050384521484375
+neighbours per source,8,60,25,-0.09217262268066406
+neighbours per source,2,30,1,-0.5145168304443359
+neighbours per source,2,30,2,0.2714405059814453
+neighbours per source,2,30,15,0.16922378540039062
+neighbours per source,2,30,17,-0.298187255859375
+neighbours per source,2,30,27,-0.12939929962158203
+neighbours per source,2,60,1,-0.7160301208496094
+neighbours per source,2,60,2,0.7940254211425781
+neighbours per source,2,60,15,-0.517913818359375
+neighbours per source,2,60,17,-1.0386581420898438
+neighbours per source,2,60,27,-0.1297626495361328
+neighbours per source,4,30,1,-0.5054111480712891
+neighbours per source,4,30,2,0.19152259826660156
+neighbours per source,4,30,15,0.058032989501953125
+neighbours per source,4,30,17,-0.3996391296386719
+neighbours per source,4,30,27,-0.1455526351928711
+neighbours per source,4,60,1,-0.8528518676757812
+neighbours per source,4,60,2,0.5291900634765625
+neighbours per source,4,60,15,-0.5891494750976562
+neighbours per source,4,60,17,-1.2449836730957031
+neighbours per source,4,60,27,-0.2647380828857422
+neighbours per source,8,30,1,-0.4645538330078125
+neighbours per source,8,30,2,0.0978546142578125
+neighbours per source,8,30,15,0.0424652099609375
+neighbours per source,8,30,17,-0.41397857666015625
+neighbours per source,8,30,27,-0.139984130859375
+neighbours per source,8,60,1,-0.8332633972167969
+neighbours per source,8,60,2,0.27597808837890625
+neighbours per source,8,60,15,-0.6216812133789062
+neighbours per source,8,60,17,-1.2794609069824219
+neighbours per source,8,60,27,-0.2980194091796875
+neighbours per source,2,30,3,-0.48117828369140625
+neighbours per source,2,30,7,-1.4052352905273438
+neighbours per source,2,30,21,-1.1200237274169922
+neighbours per source,2,30,22,-0.14664459228515625
+neighbours per source,2,30,23,-0.687525749206543
+neighbours per source,2,60,3,-1.0235977172851562
+neighbours per source,2,60,7,-2.6786575317382812
+neighbours per source,2,60,21,-2.0767173767089844
+neighbours per source,2,60,22,-0.11226654052734375
+neighbours per source,2,60,23,-1.5144481658935547
+neighbours per source,4,30,3,-0.5943450927734375
+neighbours per source,4,30,7,-1.3470039367675781
+neighbours per source,4,30,21,-1.1416454315185547
+neighbours per source,4,30,22,-0.14489269256591797
+neighbours per source,4,30,23,-0.6631946563720703
+neighbours per source,4,60,3,-1.1967506408691406
+neighbours per source,4,60,7,-2.4766807556152344
+neighbours per source,4,60,21,-2.223907470703125
+neighbours per source,4,60,22,-0.20977401733398438
+neighbours per source,4,60,23,-1.4974651336669922
+neighbours per source,8,30,3,-0.548675537109375
+neighbours per source,8,30,7,-1.2760238647460938
+neighbours per source,8,30,21,-0.9892807006835938
+neighbours per source,8,30,22,-0.14345741271972656
+neighbours per source,8,30,23,-0.6351909637451172
+neighbours per source,8,60,3,-1.1527137756347656
+neighbours per source,8,60,7,-2.30999755859375
+neighbours per source,8,60,21,-2.0893478393554688
+neighbours per source,8,60,22,-0.25245094299316406
+neighbours per source,8,60,23,-1.4166545867919922
+neighbours per source,2,30,6,0.005962371826171875
+neighbours per source,2,30,14,-0.4896373748779297
+neighbours per source,2,30,18,-0.14598846435546875
+neighbours per source,2,30,26,-0.3001213073730469
+neighbours per source,2,60,6,0.7314338684082031
+neighbours per source,2,60,14,-1.8252449035644531
+neighbours per source,2,60,18,-0.5376663208007812
+neighbours per source,2,60,26,-1.0928421020507812
+neighbours per source,4,30,6,0.20682525634765625
+neighbours per source,4,30,14,-0.6043128967285156
+neighbours per source,4,30,18,-0.24295616149902344
+neighbours per source,4,30,26,-0.3269672393798828
+neighbours per source,4,60,6,0.922454833984375
+neighbours per source,4,60,14,-2.246551513671875
+neighbours per source,4,60,18,-0.8596229553222656
+neighbours per source,4,60,26,-1.0239601135253906
+neighbours per source,8,30,6,0.117706298828125
+neighbours per source,8,30,14,-0.38636207580566406
+neighbours per source,8,30,18,-0.2232074737548828
+neighbours per source,8,30,26,-0.3157196044921875
+neighbours per source,8,60,6,0.7759933471679688
+neighbours per source,8,60,14,-1.8525238037109375
+neighbours per source,8,60,18,-0.8303565979003906
+neighbours per source,8,60,26,-0.9568710327148438
+neighbours per source,2,30,5,-0.03430938720703125
+neighbours per source,2,30,11,-0.12816810607910156
+neighbours per source,2,30,16,-0.21692466735839844
+neighbours per source,2,30,28,-0.4092397689819336
+neighbours per source,2,60,5,-0.12667083740234375
+neighbours per source,2,60,11,-0.08375930786132812
+neighbours per source,2,60,16,-0.36313629150390625
+neighbours per source,2,60,28,-0.7891063690185547
+neighbours per source,4,30,5,-0.024135589599609375
+neighbours per source,4,30,11,-0.3303413391113281
+neighbours per source,4,30,16,-0.195587158203125
+neighbours per source,4,30,28,-0.49913787841796875
+neighbours per source,4,60,5,-0.29460716247558594
+neighbours per source,4,60,11,-0.3853187561035156
+neighbours per source,4,60,16,-0.5287628173828125
+neighbours per source,4,60,28,-0.990203857421875
+neighbours per source,8,30,5,-0.08452606201171875
+neighbours per source,8,30,11,-0.4080772399902344
+neighbours per source,8,30,16,-0.1471080780029297
+neighbours per source,8,30,28,-0.4939098358154297
+neighbours per source,8,60,5,-0.4296703338623047
+neighbours per source,8,60,11,-0.5168037414550781
+neighbours per source,8,60,16,-0.565277099609375
+neighbours per source,8,60,28,-1.0169181823730469
+memory age gap (min),60,30,4,-0.9891548156738281
+memory age gap (min),60,30,19,-0.7591018676757812
+memory age gap (min),60,30,20,-0.6502304077148438
+memory age gap (min),60,30,24,-0.34552860260009766
+memory age gap (min),60,30,25,-0.07131576538085938
+memory age gap (min),60,60,4,-2.2558250427246094
+memory age gap (min),60,60,19,-1.5723304748535156
+memory age gap (min),60,60,20,-1.4719467163085938
+memory age gap (min),60,60,24,-1.3335304260253906
+memory age gap (min),60,60,25,-0.05265617370605469
+memory age gap (min),60,30,1,-0.5370960235595703
+memory age gap (min),60,30,2,0.06688785552978516
+memory age gap (min),60,30,15,0.04067230224609375
+memory age gap (min),60,30,17,-0.41606903076171875
+memory age gap (min),60,30,27,-0.1399402618408203
+memory age gap (min),60,60,1,-0.9622573852539062
+memory age gap (min),60,60,2,0.19363784790039062
+memory age gap (min),60,60,15,-0.5925331115722656
+memory age gap (min),60,60,17,-1.28704833984375
+memory age gap (min),60,60,27,-0.2891254425048828
+memory age gap (min),60,30,3,-0.5465240478515625
+memory age gap (min),60,30,7,-1.2397193908691406
+memory age gap (min),60,30,21,-0.9683361053466797
+memory age gap (min),60,30,22,-0.13857650756835938
+memory age gap (min),60,30,23,-0.6106681823730469
+memory age gap (min),60,60,3,-1.1362838745117188
+memory age gap (min),60,60,7,-2.1808815002441406
+memory age gap (min),60,60,21,-2.026691436767578
+memory age gap (min),60,60,22,-0.22854995727539062
+memory age gap (min),60,60,23,-1.3326740264892578
+memory age gap (min),60,30,6,0.11890411376953125
+memory age gap (min),60,30,14,-0.3495159149169922
+memory age gap (min),60,30,18,-0.21207427978515625
+memory age gap (min),60,30,26,-0.30430030822753906
+memory age gap (min),60,60,6,0.7115898132324219
+memory age gap (min),60,60,14,-1.8053474426269531
+memory age gap (min),60,60,18,-0.8227043151855469
+memory age gap (min),60,60,26,-0.914031982421875
+memory age gap (min),60,30,5,-0.0980224609375
+memory age gap (min),60,30,11,-0.4105548858642578
+memory age gap (min),60,30,16,-0.13463211059570312
+memory age gap (min),60,30,28,-0.49602508544921875
+memory age gap (min),60,60,5,-0.4485054016113281
+memory age gap (min),60,60,11,-0.5226631164550781
+memory age gap (min),60,60,16,-0.5150489807128906
+memory age gap (min),60,60,28,-1.0173053741455078
+memory age gap (min),120,30,4,-1.0020332336425781
+memory age gap (min),120,30,19,-0.7878684997558594
+memory age gap (min),120,30,20,-0.6653842926025391
+memory age gap (min),120,30,24,-0.34405994415283203
+memory age gap (min),120,30,25,-0.09640121459960938
+memory age gap (min),120,60,4,-2.3325729370117188
+memory age gap (min),120,60,19,-1.6622657775878906
+memory age gap (min),120,60,20,-1.5122528076171875
+memory age gap (min),120,60,24,-1.3050384521484375
+memory age gap (min),120,60,25,-0.09217262268066406
+memory age gap (min),120,30,1,-0.4645538330078125
+memory age gap (min),120,30,2,0.0978546142578125
+memory age gap (min),120,30,15,0.0424652099609375
+memory age gap (min),120,30,17,-0.41397857666015625
+memory age gap (min),120,30,27,-0.139984130859375
+memory age gap (min),120,60,1,-0.8332633972167969
+memory age gap (min),120,60,2,0.27597808837890625
+memory age gap (min),120,60,15,-0.6216812133789062
+memory age gap (min),120,60,17,-1.2794609069824219
+memory age gap (min),120,60,27,-0.2980194091796875
+memory age gap (min),120,30,3,-0.548675537109375
+memory age gap (min),120,30,7,-1.2760238647460938
+memory age gap (min),120,30,21,-0.9892807006835938
+memory age gap (min),120,30,22,-0.14345741271972656
+memory age gap (min),120,30,23,-0.6351909637451172
+memory age gap (min),120,60,3,-1.1527137756347656
+memory age gap (min),120,60,7,-2.30999755859375
+memory age gap (min),120,60,21,-2.0893478393554688
+memory age gap (min),120,60,22,-0.25245094299316406
+memory age gap (min),120,60,23,-1.4166545867919922
+memory age gap (min),120,30,6,0.117706298828125
+memory age gap (min),120,30,14,-0.38636207580566406
+memory age gap (min),120,30,18,-0.2232074737548828
+memory age gap (min),120,30,26,-0.3157196044921875
+memory age gap (min),120,60,6,0.7759933471679688
+memory age gap (min),120,60,14,-1.8525238037109375
+memory age gap (min),120,60,18,-0.8303565979003906
+memory age gap (min),120,60,26,-0.9568710327148438
+memory age gap (min),120,30,5,-0.08452606201171875
+memory age gap (min),120,30,11,-0.4080772399902344
+memory age gap (min),120,30,16,-0.1471080780029297
+memory age gap (min),120,30,28,-0.4939098358154297
+memory age gap (min),120,60,5,-0.4296703338623047
+memory age gap (min),120,60,11,-0.5168037414550781
+memory age gap (min),120,60,16,-0.565277099609375
+memory age gap (min),120,60,28,-1.0169181823730469
+memory age gap (min),240,30,4,-1.0417709350585938
+memory age gap (min),240,30,19,-0.8085155487060547
+memory age gap (min),240,30,20,-0.6926059722900391
+memory age gap (min),240,30,24,-0.36060237884521484
+memory age gap (min),240,30,25,-0.09393501281738281
+memory age gap (min),240,60,4,-2.4451751708984375
+memory age gap (min),240,60,19,-1.748199462890625
+memory age gap (min),240,60,20,-1.5496864318847656
+memory age gap (min),240,60,24,-1.3171195983886719
+memory age gap (min),240,60,25,-0.11980819702148438
+memory age gap (min),240,30,1,-0.48995208740234375
+memory age gap (min),240,30,2,0.11099720001220703
+memory age gap (min),240,30,15,0.045490264892578125
+memory age gap (min),240,30,17,-0.43059539794921875
+memory age gap (min),240,30,27,-0.13633441925048828
+memory age gap (min),240,60,1,-0.8622245788574219
+memory age gap (min),240,60,2,0.3199577331542969
+memory age gap (min),240,60,15,-0.62554931640625
+memory age gap (min),240,60,17,-1.3167800903320312
+memory age gap (min),240,60,27,-0.2862567901611328
+memory age gap (min),240,30,3,-0.5532646179199219
+memory age gap (min),240,30,7,-1.242715835571289
+memory age gap (min),240,30,21,-1.011911392211914
+memory age gap (min),240,30,22,-0.14363765716552734
+memory age gap (min),240,30,23,-0.6522274017333984
+memory age gap (min),240,60,3,-1.2102394104003906
+memory age gap (min),240,60,7,-2.2705841064453125
+memory age gap (min),240,60,21,-2.120960235595703
+memory age gap (min),240,60,22,-0.2690143585205078
+memory age gap (min),240,60,23,-1.4729671478271484
+memory age gap (min),240,30,6,0.12020492553710938
+memory age gap (min),240,30,14,-0.3716926574707031
+memory age gap (min),240,30,18,-0.24515724182128906
+memory age gap (min),240,30,26,-0.30745887756347656
+memory age gap (min),240,60,6,0.8128776550292969
+memory age gap (min),240,60,14,-1.8542976379394531
+memory age gap (min),240,60,18,-0.9066009521484375
+memory age gap (min),240,60,26,-0.9379615783691406
+memory age gap (min),240,30,5,-0.0860443115234375
+memory age gap (min),240,30,11,-0.4383563995361328
+memory age gap (min),240,30,16,-0.15362548828125
+memory age gap (min),240,30,28,-0.4839468002319336
+memory age gap (min),240,60,5,-0.4141807556152344
+memory age gap (min),240,60,11,-0.53143310546875
+memory age gap (min),240,60,16,-0.5114898681640625
+memory age gap (min),240,60,28,-0.9926872253417969

@@ -1,0 +1,17 @@
+model,h,sens,prec,f1
+cgm_pt,30,79.7,67.4,73.0
+cgm_pt,60,53.6,52.1,52.8
+cgm_pt_hw,30,82.0,65.2,72.6
+cgm_pt_hw,60,62.7,47.8,54.3
+chronos_bolt,30,79.9,62.8,70.4
+chronos_bolt,60,61.0,46.3,52.7
+gbdt_ctx,30,57.4,80.5,67.0
+gbdt_ctx,60,20.5,70.2,31.7
+persistence,30,67.5,67.8,67.6
+persistence,60,50.0,51.0,50.5
+rag_text_pt,30,80.3,68.2,73.7
+rag_text_pt,60,53.9,55.9,54.9
+rag_text_pt_hw,30,82.3,65.9,73.2
+rag_text_pt_hw,60,60.4,49.5,54.4
+ridge_ctx,30,64.8,74.9,69.5
+ridge_ctx,60,17.0,57.3,26.2

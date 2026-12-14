@@ -1,0 +1,103 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6182.75it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+d1namo: 7 patients, 7667 windows, 7 folds, 4420 distinct sentences
+fold 1/7 cgm done
+fold 1/7 cgm_pt done
+fold 1/7 num_pt done
+fold 1/7 text_pt done
+fold 1/7 num_text_pt done
+fold 1/7 rag_pt done
+fold 1/7 rag_text_pt done
+fold 2/7 cgm done
+fold 2/7 cgm_pt done
+fold 2/7 num_pt done
+fold 2/7 text_pt done
+fold 2/7 num_text_pt done
+fold 2/7 rag_pt done
+fold 2/7 rag_text_pt done
+fold 3/7 cgm done
+fold 3/7 cgm_pt done
+fold 3/7 num_pt done
+fold 3/7 text_pt done
+fold 3/7 num_text_pt done
+fold 3/7 rag_pt done
+fold 3/7 rag_text_pt done
+fold 4/7 cgm done
+fold 4/7 cgm_pt done
+fold 4/7 num_pt done
+fold 4/7 text_pt done
+fold 4/7 num_text_pt done
+fold 4/7 rag_pt done
+fold 4/7 rag_text_pt done
+fold 5/7 cgm done
+fold 5/7 cgm_pt done
+fold 5/7 num_pt done
+fold 5/7 text_pt done
+fold 5/7 num_text_pt done
+fold 5/7 rag_pt done
+fold 5/7 rag_text_pt done
+fold 6/7 cgm done
+fold 6/7 cgm_pt done
+fold 6/7 num_pt done
+fold 6/7 text_pt done
+fold 6/7 num_text_pt done
+fold 6/7 rag_pt done
+fold 6/7 rag_text_pt done
+fold 7/7 cgm done
+fold 7/7 cgm_pt done
+fold 7/7 num_pt done
+fold 7/7 text_pt done
+fold 7/7 num_text_pt done
+fold 7/7 rag_pt done
+fold 7/7 rag_text_pt done
+              rmse        rmse_low       
+h               30     60       30     60
+variant                                  
+cgm          18.96  40.17    10.95  28.97
+cgm_pt       18.15  39.17    10.80  29.17
+num_pt       21.21  41.83    13.73  32.70
+num_text_pt  21.74  42.14    14.15  32.96
+rag_pt       17.87  38.98    10.45  28.40
+rag_text_pt  17.95  38.93    10.37  29.52
+text_pt      18.14  39.28    10.74  28.99
+                miss_pct  early_pct  fa_day   cov
+variant     h                                    
+cgm         30     10.71      95.65    1.23  0.89
+            60     10.99      95.65    2.55  0.90
+cgm_pt      30     10.80      95.65    1.24  0.88
+            60     10.89      95.65    2.54  0.90
+num_pt      30      8.85      94.20    1.49  0.88
+            60      9.68      95.65    3.06  0.89
+num_text_pt 30      9.59      95.65    1.54  0.88
+            60     10.06      95.65    2.91  0.89
+rag_pt      30     10.24      95.65    1.19  0.88
+            60     11.64      95.65    2.52  0.89
+rag_text_pt 30     10.43      95.65    1.16  0.88
+            60     11.82      95.65    2.55  0.89
+text_pt     30     10.43      95.65    1.28  0.88
+            60     11.55      95.65    2.47  0.90
+       ref          new   h    metric  mean_diff  n  n_lower      p
+0   cgm_pt          cgm  30      rmse      0.803  7        0  0.016
+1   cgm_pt          cgm  30  rmse_low      0.153  6        2  0.562
+2   cgm_pt          cgm  60      rmse      0.994  7        0  0.016
+3   cgm_pt          cgm  60  rmse_low     -0.200  6        4  0.688
+4   cgm_pt       num_pt  30      rmse      3.055  7        0  0.016
+5   cgm_pt       num_pt  30  rmse_low      2.932  6        2  0.156
+6   cgm_pt       num_pt  60      rmse      2.660  7        0  0.016
+7   cgm_pt       num_pt  60  rmse_low      3.525  6        2  0.312
+8   cgm_pt  num_text_pt  30      rmse      3.585  7        0  0.016
+9   cgm_pt  num_text_pt  30  rmse_low      3.349  6        2  0.156
+10  cgm_pt  num_text_pt  60      rmse      2.967  7        0  0.016
+11  cgm_pt  num_text_pt  60  rmse_low      3.790  6        2  0.438
+12  cgm_pt       rag_pt  30      rmse     -0.289  7        6  0.031
+13  cgm_pt       rag_pt  30  rmse_low     -0.350  6        3  0.562
+14  cgm_pt       rag_pt  60      rmse     -0.194  7        6  0.297
+15  cgm_pt       rag_pt  60  rmse_low     -0.776  6        5  0.156
+16  cgm_pt  rag_text_pt  30      rmse     -0.201  7        6  0.078
+17  cgm_pt  rag_text_pt  30  rmse_low     -0.427  6        5  0.156
+18  cgm_pt  rag_text_pt  60      rmse     -0.239  7        5  0.156
+19  cgm_pt  rag_text_pt  60  rmse_low      0.353  6        4  1.000
+20  cgm_pt      text_pt  30      rmse     -0.011  7        4  0.688
+21  cgm_pt      text_pt  30  rmse_low     -0.063  6        5  0.438
+22  cgm_pt      text_pt  60      rmse      0.104  7        2  0.688
+23  cgm_pt      text_pt  60  rmse_low     -0.185  6        5  0.438

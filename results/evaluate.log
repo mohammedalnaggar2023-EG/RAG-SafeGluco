@@ -1,0 +1,31 @@
+evaluated persistence (1 seeds)
+evaluated linear_trend (1 seeds)
+evaluated base_long (3 seeds)
+evaluated base_mse (3 seeds)
+evaluated base (3 seeds)
+evaluated base_text (3 seeds)
+evaluated ensemble (1 seeds)
+evaluated err_corr (1 seeds)
+evaluated rag_long (3 seeds)
+evaluated rag_long_tod (3 seeds)
+evaluated rag_pop (3 seeds)
+evaluated rag (3 seeds)
+evaluated rag_struct (3 seeds)
+evaluated rag_text (3 seeds)
+evaluated rag_tod (3 seeds)
+           model  rmse_30  rmse_low_30  rmse_60  rmse_low_60  coverage_30  online_miss_30  online_early_30  online_fa_day_30
+0    persistence    26.63        21.89    43.15        39.97         0.89           10.49            70.21              0.94
+1   linear_trend    32.26        25.97    64.67        51.00         0.89            9.97            87.77              2.57
+2      base_long    23.67        16.15    39.64        29.27         0.89           10.23            79.26              1.22
+3       base_mse    23.09        21.91    38.29        42.65         0.89            9.55            80.44              1.33
+4           base    23.86        15.43    39.97        27.91         0.89           10.29            79.14              1.22
+5      base_text    23.87        15.43    40.29        27.13         0.89           10.41            79.79              1.24
+6       ensemble    23.50        15.70    39.44        28.39         0.89           10.35            79.79              1.18
+7       err_corr    23.63        16.94    39.33        31.17         0.89           10.26            79.61              1.25
+8       rag_long    23.79        16.17    39.82        29.50         0.89           10.36            79.96              1.26
+9   rag_long_tod    23.86        15.62    39.78        28.30         0.89           10.31            80.02              1.24
+10       rag_pop    23.91        15.64    40.10        28.12         0.89           10.42            80.73              1.29
+11           rag    23.85        15.73    40.03        28.31         0.89           10.22            80.20              1.27
+12    rag_struct    24.12        15.65    40.23        29.05         0.89           10.26            80.56              1.30
+13      rag_text    23.84        15.63    39.99        28.09         0.89           10.32            80.26              1.26
+14       rag_tod    23.58        16.25    39.42        29.34         0.89           10.54            79.73              1.24

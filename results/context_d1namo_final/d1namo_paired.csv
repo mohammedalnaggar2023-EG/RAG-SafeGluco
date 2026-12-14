@@ -1,0 +1,9 @@
+ref,new,h,metric,mean_diff,n,n_lower,p
+cgm_pt,rag_per_text_pt,30,rmse,-0.2364014216831752,7,6,0.078125
+cgm_pt,rag_per_text_pt,30,rmse_low,-0.687015109592014,6,5,0.0625
+cgm_pt,rag_per_text_pt,60,rmse,-0.33624494643438346,7,5,0.078125
+cgm_pt,rag_per_text_pt,60,rmse_low,0.059125476413303936,6,3,1.0
+cgm_pt,rag_text_pt,30,rmse,-0.2653234572637648,7,6,0.078125
+cgm_pt,rag_text_pt,30,rmse_low,-0.405222389433119,6,5,0.21875
+cgm_pt,rag_text_pt,60,rmse,-0.21891929989769313,7,6,0.046875
+cgm_pt,rag_text_pt,60,rmse_low,0.39966419008043097,6,4,1.0

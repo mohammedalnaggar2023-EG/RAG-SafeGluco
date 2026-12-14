@@ -1,0 +1,352 @@
+sid,age,alg,mod,dev,grp,sex
+AZT1D:16,40.0,Control-IQ,AID,t:slim X2,,Male
+AZT1D:18,65.0,Control-IQ,AID,t:slim X2,,Male
+AZT1D:20,61.0,Control-IQ,AID,t:slim X2,,Female
+AZT1D:5,80.0,Control-IQ,AID,t:slim X2,,Male
+BrisT1D:P01,24.0,640G,,MiniMed 640G,,Female
+BrisT1D:P24,21.0,,,t:slim X2,,Non-binary
+CTR3:10,25.0,,AID,Roche Accu-Check,,Male
+CTR3:12,45.0,,AID,Roche Accu-Check,,Female
+CTR3:13,39.0,,AID,Roche Accu-Check,,Male
+CTR3:5,47.0,,AID,Roche Accu-Check,,Male
+CTR3:9,46.0,,AID,Roche Accu-Check,,Female
+DCLP3:120,26.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:122,16.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:123,15.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP3:130,46.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:132,24.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:143,32.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:163,22.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP3:165,63.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:20,30.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:22,42.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP3:28,59.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP3:41,17.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:44,14.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:46,17.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:5,46.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:57,51.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:65,25.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP3:66,41.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP3:74,14.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP3:89,27.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP3:93,55.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP5:1,12.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP5:100,9.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP5:11,7.0,Control-IQ,AID,t:slim X2,SC,Male
+DCLP5:12,10.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP5:19,13.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP5:2,13.0,Basal-IQ,SAP,t:slim X2,SC,Male
+DCLP5:21,13.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP5:22,13.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP5:23,12.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP5:28,13.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP5:30,8.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP5:41,10.0,Control-IQ,AID,t:slim X2,SC,Male
+DCLP5:43,9.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP5:56,12.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP5:65,10.0,Control-IQ,AID,t:slim X2,SC,Female
+DCLP5:66,12.0,Control-IQ,AID,t:slim X2,SC,Male
+DCLP5:76,8.0,Control-IQ,AID,t:slim X2,CLC,Female
+DCLP5:77,7.0,Control-IQ,AID,t:slim X2,CLC,Male
+DCLP5:8,7.0,Control-IQ,AID,t:slim X2,CLC,Female
+Flair:100,19.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:103,23.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:105,23.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:107,22.0,SmartGuard,AID,MiniMed 670G,670G,
+Flair:120,26.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:125,16.0,SmartGuard,AID,MiniMed 670G,670G,
+Flair:13,16.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:14,17.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:23,25.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:27,14.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:37,16.0,SmartGuard,AID,MiniMed 670G,670G,
+Flair:46,14.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:51,15.0,SmartGuard,AID,MiniMed 670G,670G,
+Flair:71,17.0,SmartGuard,AID,MiniMed 670G,670G,
+Flair:75,18.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:79,23.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:85,25.0,SmartGuard,AID,MiniMed 670G,670G,
+Flair:88,15.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:94,17.0,780G Advanced HCL,AID,MiniMed 670G,AHCL,
+Flair:95,14.0,SmartGuard,AID,MiniMed 670G,670G,
+Flair:96,29.0,SmartGuard,AID,MiniMed 670G,670G,
+HUPA-UCM:21,48.6,,MDI,Multiple Daily Injections,,Female
+HUPA-UCM:23,22.9,,MDI,Multiple Daily Injections,,Male
+HUPA-UCM:27,26.4,,MDI,Multiple Daily Injections,,Male
+HUPA-UCM:7,37.6,,SAP,Medtronic Pump,,Male
+IOBP2:IOBP2-116,56.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-12,57.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-128,14.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-130,13.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-151,66.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-155,39.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-168,33.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-171,37.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-183,63.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-187,31.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-198,6.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-203,9.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-205,72.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-214,15.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-217,37.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-221,61.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-222,27.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-23,11.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-233,32.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-255,16.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-27,65.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-279,9.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-282,59.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-3,7.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-30,15.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-302,18.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-314,21.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-318,29.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-32,49.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-326,66.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-346,14.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-358,36.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-36,34.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-365,13.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-377,6.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-392,47.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-396,15.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-407,15.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-42,62.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-424,30.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-443,44.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-444,21.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-445,14.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-45,57.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-452,8.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-468,11.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-492,24.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-50,11.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-503,40.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-511,53.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-527,67.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-534,12.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-539,32.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-548,9.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-552,29.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-57,50.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-588,50.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+IOBP2:IOBP2-590,10.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-592,9.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-594,59.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-81,55.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BP,
+IOBP2:IOBP2-89,35.0,iLet Bionic Pancreas,AID,Beta Bionics Gen 4 iLet,BPFiasp,
+Loop:1000,6.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:1002,3.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1005,29.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:1041,63.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1046,6.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1048,26.0,LoopAlgorithm,AID,,,
+Loop:1060,13.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1066,28.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1074,11.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1079,39.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:1080,31.0,LoopAlgorithm,AID,,,
+Loop:1081,34.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:1082,29.0,LoopAlgorithm,AID,,,
+Loop:1083,8.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1107,12.0,LoopAlgorithm,AID,MiniMed 523/723,,Male
+Loop:1123,3.0,LoopAlgorithm,AID,MiniMed 523/723,,Female
+Loop:1133,54.0,LoopAlgorithm,AID,,,
+Loop:1140,65.0,LoopAlgorithm,AID,MiniMed 523/723,,Female
+Loop:1141,8.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1145,19.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:115,12.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:1155,59.0,LoopAlgorithm,AID,MiniMed 523/723,,Female
+Loop:1161,8.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:1164,6.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1172,14.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:1178,11.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:1184,71.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:1198,38.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:120,37.0,LoopAlgorithm,AID,MiniMed 515/715,,Male
+Loop:124,15.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:128,11.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:129,7.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:13,32.0,LoopAlgorithm,AID,,,
+Loop:131,51.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:138,10.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:15,19.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:150,18.0,LoopAlgorithm,AID,,,
+Loop:156,21.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:16,37.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:162,11.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:190,26.0,LoopAlgorithm,AID,MiniMed 554/754,,Female
+Loop:200,13.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:204,13.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:208,59.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:234,8.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:236,5.0,LoopAlgorithm,AID,MiniMed 523/723,,Male
+Loop:240,62.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:245,17.0,LoopAlgorithm,AID,MiniMed 523/723,,Female
+Loop:249,8.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:252,7.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:255,7.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:256,38.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:258,12.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:26,11.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:262,26.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:266,52.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:272,29.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:273,6.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:277,57.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:281,9.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:282,17.0,LoopAlgorithm,AID,MiniMed 515/715,,Male
+Loop:291,9.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:293,29.0,LoopAlgorithm,AID,MiniMed 515/715,,Male
+Loop:295,46.0,LoopAlgorithm,AID,MiniMed 522/722,,Male
+Loop:297,36.0,LoopAlgorithm,AID,,,
+Loop:304,12.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:314,2.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:327,51.0,LoopAlgorithm,AID,MiniMed 522/722,,Male
+Loop:333,10.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:340,43.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:358,8.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:363,35.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:366,26.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:381,41.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:382,39.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:384,53.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:396,25.0,LoopAlgorithm,AID,,,
+Loop:400,13.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:404,25.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:405,45.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:408,55.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:414,11.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:417,31.0,LoopAlgorithm,AID,,,
+Loop:425,43.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:427,37.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:430,36.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:435,33.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:442,29.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:450,48.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:451,56.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:453,34.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:456,49.0,LoopAlgorithm,AID,,,
+Loop:460,6.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:463,45.0,LoopAlgorithm,AID,,,
+Loop:467,57.0,LoopAlgorithm,AID,MiniMed 523/723,,Male
+Loop:481,5.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:487,12.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:497,37.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:5,38.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:515,45.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:522,29.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:524,8.0,LoopAlgorithm,AID,MiniMed 522/722,,Male
+Loop:530,10.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:532,39.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:587,44.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:588,15.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:617,41.0,LoopAlgorithm,AID,MiniMed 523/723,,Female
+Loop:62,5.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:626,15.0,LoopAlgorithm,AID,MiniMed 523/723,,Male
+Loop:630,9.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:636,8.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:641,70.0,LoopAlgorithm,AID,MiniMed 522/722,,Male
+Loop:646,38.0,LoopAlgorithm,AID,,,
+Loop:654,35.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:660,42.0,LoopAlgorithm,AID,MiniMed 523/723,,Male
+Loop:675,29.0,LoopAlgorithm,AID,,,
+Loop:679,37.0,LoopAlgorithm,AID,MiniMed 523/723,,Male
+Loop:689,65.0,LoopAlgorithm,AID,MiniMed 515/715,,Female
+Loop:692,33.0,LoopAlgorithm,AID,MiniMed 523/723,,Male
+Loop:693,35.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:70,25.0,LoopAlgorithm,AID,MiniMed 523/723,,Female
+Loop:716,39.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:729,24.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:730,29.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:732,42.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:733,9.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:74,9.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:754,8.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:76,46.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:764,11.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:773,68.0,LoopAlgorithm,AID,MiniMed 515/715,,Male
+Loop:778,13.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:787,20.0,LoopAlgorithm,AID,MiniMed 523/723,,Male
+Loop:788,36.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:795,16.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:806,29.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:810,27.0,LoopAlgorithm,AID,MiniMed 522/722,,Male
+Loop:814,13.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:82,21.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:826,43.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:831,10.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:833,35.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:845,9.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:853,8.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:854,11.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:863,50.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:880,8.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:883,7.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:899,31.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:900,51.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:914,20.0,LoopAlgorithm,AID,MiniMed 523/723,,Female
+Loop:921,73.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:927,46.0,LoopAlgorithm,AID,OmniPod,,Male
+Loop:946,4.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:96,38.0,LoopAlgorithm,AID,MiniMed 523/723,,Female
+Loop:967,56.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:969,51.0,LoopAlgorithm,AID,MiniMed 522/722,,Female
+Loop:97,9.0,LoopAlgorithm,AID,OmniPod,,Female
+Loop:973,19.0,LoopAlgorithm,AID,MiniMed 515/715,,Male
+Loop:986,4.0,LoopAlgorithm,AID,OmniPod,,Male
+PEDAP:109,4.0,Control-IQ,AID,t:slim X2,CLC,Male
+PEDAP:13,5.0,Control-IQ,AID,t:slim X2,CLC,Female
+PEDAP:26,4.0,Control-IQ,AID,t:slim X2,CLC,Male
+PEDAP:3,2.0,Control-IQ,AID,t:slim X2,CLC,Female
+PEDAP:31,2.0,Control-IQ,AID,t:slim X2,CLC,Male
+PEDAP:43,3.0,Control-IQ,AID,t:slim X2,CLC,Female
+PEDAP:59,5.0,Control-IQ,AID,t:slim X2,CLC,Male
+PEDAP:64,4.0,Control-IQ,AID,t:slim X2,CLC,Male
+PEDAP:65,3.0,Control-IQ,AID,t:slim X2,CLC,Female
+PEDAP:87,2.0,Control-IQ,AID,t:slim X2,CLC,Female
+PEDAP:93,2.0,Control-IQ,AID,t:slim X2,CLC,Male
+ReplaceBG:105,42.0,Basal-Bolus,SAP,Paradigm Revel 523,CGM Only,Female
+ReplaceBG:106,51.0,Basal-Bolus,SAP,Paradigm Revel 523,CGM+BGM,Male
+ReplaceBG:119,39.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM+BGM,Male
+ReplaceBG:124,50.0,Basal-Bolus,SAP,MiniMed 530G 751,CGM+BGM,Male
+ReplaceBG:136,37.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM Only,Male
+ReplaceBG:139,61.0,Basal-Bolus,SAP,MiniMed 530G 751,CGM Only,Male
+ReplaceBG:14,48.0,Basal-Bolus,SAP,OmniPod,CGM Only,Female
+ReplaceBG:15,49.0,Basal-Bolus,SAP,OmniPod,CGM+BGM,Male
+ReplaceBG:157,36.0,Basal-Bolus,SAP,MiniMed 530G 551,CGM+BGM,Female
+ReplaceBG:158,43.0,Basal-Bolus,SAP,MiniMed 530G 551,CGM+BGM,Male
+ReplaceBG:162,19.0,Basal-Bolus,SAP,MiniMed 530G 751,CGM Only,Female
+ReplaceBG:172,27.0,Basal-Bolus,SAP,t:slim G4,CGM Only,Female
+ReplaceBG:193,36.0,Basal-Bolus,SAP,MiniMed 530G 751,CGM Only,Female
+ReplaceBG:197,30.0,Basal-Bolus,SAP,MiniMed 530G 751,CGM+BGM,Male
+ReplaceBG:2,29.0,Basal-Bolus,SAP,t:slim G4,CGM Only,Male
+ReplaceBG:21,59.0,Basal-Bolus,SAP,MiniMed 530G 751,CGM Only,Female
+ReplaceBG:211,26.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM+BGM,Female
+ReplaceBG:222,56.0,Basal-Bolus,SAP,OmniPod,CGM Only,Male
+ReplaceBG:233,36.0,Basal-Bolus,SAP,OmniPod,CGM+BGM,Female
+ReplaceBG:239,37.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM+BGM,Female
+ReplaceBG:24,39.0,Basal-Bolus,SAP,MiniMed 530G 551,CGM Only,Male
+ReplaceBG:250,56.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM Only,Male
+ReplaceBG:251,52.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM Only,Male
+ReplaceBG:254,33.0,Basal-Bolus,SAP,Paradigm Revel 523,CGM Only,Female
+ReplaceBG:274,50.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM Only,Male
+ReplaceBG:276,58.0,Basal-Bolus,SAP,Paradigm Revel 523,CGM Only,Male
+ReplaceBG:285,58.0,Basal-Bolus,SAP,OmniPod,CGM Only,Female
+ReplaceBG:287,50.0,Basal-Bolus,SAP,Paradigm Revel 523,CGM Only,Female
+ReplaceBG:31,49.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM Only,Male
+ReplaceBG:37,37.0,,,,,Male
+ReplaceBG:41,52.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM+BGM,Male
+ReplaceBG:42,50.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM+BGM,Female
+ReplaceBG:54,53.0,Basal-Bolus,SAP,Paradigm Revel 723,CGM Only,Male
+ReplaceBG:58,31.0,Basal-Bolus,SAP,Paradigm Revel 523,CGM Only,Female
+ReplaceBG:62,43.0,Basal-Bolus,SAP,MiniMed 530G 551,CGM Only,Male
+ReplaceBG:68,25.0,Basal-Bolus,SAP,MiniMed 530G 751,CGM Only,Male
+ReplaceBG:77,56.0,Basal-Bolus,SAP,MiniMed 530G 551,CGM+BGM,Male
+ReplaceBG:96,36.0,Basal-Bolus,SAP,t:slim G4,CGM Only,Female
+ShanghaiT1DM:1003,37.0,,MDI,,,Male
+ShanghaiT1DM:1004,67.0,,SAP,,,Female
+T1D-UOM:2313,39.0,MDI,MDI,Multiple Daily Injections,,Male
+T1D-UOM:2403,23.0,MDI,MDI,Multiple Daily Injections,,Male

@@ -1,0 +1,8 @@
+train 48117 windows, validation 7743, predicted 259993 (+ D1NAMO 6736)
+base seed 0: 24 epochs, 2.8 min, 130636 parameters
+base seed 1: 18 epochs, 2.3 min, 130636 parameters
+base seed 2: 10 epochs, 1.3 min, 130636 parameters
+rag seed 0: 30 epochs, 4.3 min, 171854 parameters
+rag seed 1: 17 epochs, 2.4 min, 171854 parameters
+rag seed 2: 16 epochs, 2.2 min, 171854 parameters
+base_mse seed 0: 13 epochs, 2.4 min, 130636 parameters

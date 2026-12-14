@@ -1,0 +1,12 @@
+population memory: 66340 episodes from 30 development patients
+Weinstock
+  retrieval for 611635 windows: 250 s; personal neighbours available for 99.3% of windows
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6364.74it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+  context text: 5019 distinct sentences encoded in 39 s
+D1NAMO
+  context text: 516 distinct sentences encoded in 2 s
+
+real	5m13.512s
+user	4m56.336s
+sys	4m28.794s

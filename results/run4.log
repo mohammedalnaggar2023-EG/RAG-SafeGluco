@@ -1,0 +1,13 @@
+train 48117 windows, validation 7743, predicted 259993 (+ D1NAMO 6736)
+base_long seed 0: 20 epochs, 6.5 min, 130892 parameters
+base_long seed 1: 16 epochs, 5.3 min, 130892 parameters
+base_long seed 2: 15 epochs, 5.1 min, 130892 parameters
+rag_long seed 0: 18 epochs, 5.9 min, 172110 parameters
+rag_long seed 1: 15 epochs, 5.2 min, 172110 parameters
+rag_long seed 2: 15 epochs, 5.3 min, 172110 parameters
+rag_tod seed 0: 16 epochs, 2.2 min, 171854 parameters
+rag_tod seed 1: 24 epochs, 2.9 min, 171854 parameters
+rag_tod seed 2: 16 epochs, 2.1 min, 171854 parameters
+rag_long_tod seed 0: 16 epochs, 5.4 min, 172110 parameters
+rag_long_tod seed 1: 15 epochs, 5.3 min, 172110 parameters
+rag_long_tod seed 2: 14 epochs, 4.8 min, 172110 parameters

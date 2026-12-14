@@ -1,0 +1,5 @@
+model,h,diff,upper95,ref,upper_pct_of_ref,NI_5%,NI_7.5%,NI_10%,NI_15%
+rag_text_pt,30,0.1,0.44,8.97,4.9,True,True,True,True
+rag_text_pt,60,0.34,1.08,24.32,4.5,True,True,True,True
+rag_per_text_pt,30,0.16,0.62,8.97,6.9,False,True,True,True
+rag_per_text_pt,60,0.38,1.37,24.32,5.6,False,True,True,True

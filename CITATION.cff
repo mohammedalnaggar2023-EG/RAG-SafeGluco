@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or the causal HUPA-UCM loader, please cite it as below."
+title: "RAG-SafeGluco: personal episodic memory with a safety guarantee for glucose forecasting"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Elnagar
+    given-names: Mohamad Khalil
+    orcid: "https://orcid.org/0009-0000-1211-6666"
+    affiliation: "Department of Electronics and Electrical Communications Engineering, Faculty of Electronic Engineering, Menoufia University, Menouf, Egypt"
+  - family-names: Taha
+    given-names: Taha E.
+    affiliation: "Menoufia University"
+  - family-names: Abd El-Samie
+    given-names: Fathi E.
+    affiliation: "Menoufia University"
+  - family-names: El-Fishawy
+    given-names: Adel S.
+    affiliation: "Menoufia University"
+keywords:
+  - glucose forecasting
+  - type 1 diabetes
+  - retrieval-augmented forecasting
+  - conformal risk control
+  - hypoglycemia alarm
+  - data leakage
+  - HUPA-UCM

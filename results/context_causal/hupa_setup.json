@@ -1,0 +1,55 @@
+{
+ "examples": [
+  "It is evening. Glucose is very high and falling. In the last three hours glucose stayed above 70 mg/dL and above 250 mg/dL, with moderate variability. Meal energy on board is none. About 0.7 units of insulin are active. The patient took about 300 steps in the last 30 minutes, heart rate about 100 beats per minute.",
+  "It is morning. Glucose is in range and falling slowly. In the last three hours glucose stayed above 70 mg/dL, with moderate variability. Meal energy on board is high. About 2.7 units of insulin are active, the last bolus was 60 minutes ago. The patient took about 100 steps in the last 30 minutes, heart rate about 60 beats per minute.",
+  "It is night. Glucose is low and steady. In the last three hours glucose went below 70 mg/dL, with high variability. Meal energy on board is low. About 1.5 units of insulin are active, the last bolus was 240 minutes ago. The patient is resting, heart rate about 50 beats per minute.",
+  "It is afternoon. Glucose is in range and rising slowly. In the last three hours glucose stayed above 70 mg/dL and above 250 mg/dL, with high variability. Meal energy on board is high. About 5.0 units of insulin are active, the last bolus was 20 minutes ago. The patient took about 100 steps in the last 30 minutes, heart rate about 80 beats per minute.",
+  "It is night. Glucose is high and rising slowly. In the last three hours glucose stayed above 70 mg/dL, with low variability. Meal energy on board is none. About 0.0 units of insulin are active. The patient is resting, heart rate about 60 beats per minute.",
+  "It is afternoon. Glucose is in range and steady. In the last three hours glucose stayed above 70 mg/dL, with moderate variability. A meal of about 30 g of carbohydrate is still being absorbed; the last meal was 80 minutes ago. About 6.3 units of insulin are active, the last bolus was 80 minutes ago. The patient took about 100 steps in the last 30 minutes, heart rate about 60 beats per minute.",
+  "It is night. Glucose is in range and falling slowly. In the last three hours glucose stayed above 70 mg/dL, with low variability. Meal energy on board is low. About 4.4 units of insulin are active, the last bolus was 20 minutes ago. The patient is resting, heart rate about 90 beats per minute.",
+  "It is afternoon. Glucose is near the low limit and steady. In the last three hours glucose stayed above 70 mg/dL, with low variability. Meal energy on board is low. About 1.7 units of insulin are active, the last bolus was 260 minutes ago. The patient took about 100 steps in the last 30 minutes, heart rate about 70 beats per minute."
+ ],
+ "scales": [
+  2.6051318645477295,
+  0.9258788824081421,
+  360.0,
+  360.0,
+  450.0,
+  86.03319549560547
+ ],
+ "folds": [
+  [
+   19,
+   4,
+   20,
+   24,
+   25
+  ],
+  [
+   1,
+   27,
+   15,
+   17,
+   2
+  ],
+  [
+   7,
+   3,
+   23,
+   22,
+   21
+  ],
+  [
+   18,
+   14,
+   26,
+   6
+  ],
+  [
+   28,
+   11,
+   5,
+   16
+  ]
+ ]
+}

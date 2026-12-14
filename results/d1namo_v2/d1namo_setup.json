@@ -1,0 +1,43 @@
+{
+ "examples": [
+  "It is evening. Glucose is in range and falling slowly. In the last three hours glucose stayed above 70 mg/dL, with moderate variability. Meal energy on board is low. About 4.6 units of insulin are active. The patient is lightly active, heart rate about 80 beats per minute.",
+  "It is night. Glucose is in range and falling slowly. In the last three hours glucose stayed above 70 mg/dL, with high variability. Meal energy on board is low. About 1.7 units of insulin are active. The patient is lightly active, heart rate about 80 beats per minute.",
+  "It is afternoon. Glucose is in range and falling. In the last three hours glucose stayed above 70 mg/dL, with high variability. Meal energy on board is low. About 2.2 units of insulin are active. The patient is lightly active, heart rate about 90 beats per minute.",
+  "It is evening. Glucose is high and rising. In the last three hours glucose stayed above 70 mg/dL and above 250 mg/dL, with high variability. Meal energy on board is low. About 4.9 units of insulin are active. The patient is lightly active, heart rate about 90 beats per minute.",
+  "It is night. Glucose is in range and steady. In the last three hours glucose stayed above 70 mg/dL, with low variability. Meal energy on board is high. About 0.0 units of insulin are active. The patient is lightly active, heart rate about 80 beats per minute.",
+  "It is afternoon. Glucose is in range and falling slowly. In the last three hours glucose stayed above 70 mg/dL, with high variability. Meal energy on board is moderate. About 3.8 units of insulin are active. The patient is lightly active, heart rate about 90 beats per minute.",
+  "It is night. Glucose is in range and steady. In the last three hours glucose stayed above 70 mg/dL, with moderate variability. Meal energy on board is high. About 1.6 units of insulin are active. The patient is very active, heart rate about 70 beats per minute.",
+  "It is night. Glucose is near the low limit and falling slowly. In the last three hours glucose stayed above 70 mg/dL, with high variability. Meal energy on board is none. About 0.0 units of insulin are active. The patient is very active, heart rate about 80 beats per minute."
+ ],
+ "scales": [
+  3.655688524246216,
+  625.0,
+  360.0,
+  360.0,
+  0.07345817238092422,
+  92.65992736816406
+ ],
+ "folds": [
+  [
+   1
+  ],
+  [
+   2
+  ],
+  [
+   4
+  ],
+  [
+   5
+  ],
+  [
+   6
+  ],
+  [
+   7
+  ],
+  [
+   8
+  ]
+ ]
+}

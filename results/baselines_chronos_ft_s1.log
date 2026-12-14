@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/143 [00:00<?, ?it/s]Loading weights: 100%|██████████| 143/143 [00:00<00:00, 2979.15it/s]
+fold 2/5 chronos_ft s1: 451 s
+Loading weights:   0%|          | 0/143 [00:00<?, ?it/s]Loading weights: 100%|██████████| 143/143 [00:00<00:00, 27967.24it/s]
+fold 3/5 chronos_ft s1: 442 s
+Loading weights:   0%|          | 0/143 [00:00<?, ?it/s]Loading weights: 100%|██████████| 143/143 [00:00<00:00, 27409.99it/s]
+fold 4/5 chronos_ft s1: 444 s
+Loading weights:   0%|          | 0/143 [00:00<?, ?it/s]Loading weights: 100%|██████████| 143/143 [00:00<00:00, 27164.20it/s]
+fold 5/5 chronos_ft s1: 449 s

@@ -1,0 +1,45 @@
+d1namo: 7 patients, 7667 windows, 7 folds, 4420 distinct sentences
+fold 1/7 cgm_pt done
+fold 1/7 rag_text_pt done
+fold 1/7 rag_per_text_pt done
+fold 2/7 cgm_pt done
+fold 2/7 rag_text_pt done
+fold 2/7 rag_per_text_pt done
+fold 3/7 cgm_pt done
+fold 3/7 rag_text_pt done
+fold 3/7 rag_per_text_pt done
+fold 4/7 cgm_pt done
+fold 4/7 rag_text_pt done
+fold 4/7 rag_per_text_pt done
+fold 5/7 cgm_pt done
+fold 5/7 rag_text_pt done
+fold 5/7 rag_per_text_pt done
+fold 6/7 cgm_pt done
+fold 6/7 rag_text_pt done
+fold 6/7 rag_per_text_pt done
+fold 7/7 cgm_pt done
+fold 7/7 rag_text_pt done
+fold 7/7 rag_per_text_pt done
+                  rmse        rmse_low       
+h                   30     60       30     60
+variant                                      
+cgm_pt           18.23  39.17    10.74  29.10
+rag_per_text_pt  17.99  38.84    10.06  29.16
+rag_text_pt      17.96  38.95    10.34  29.50
+                    miss_pct  early_pct  fa_day   cov
+variant         h                                    
+cgm_pt          30     10.71      95.65    1.24  0.88
+                60     11.27      95.65    2.60  0.90
+rag_per_text_pt 30     10.61      94.20    1.19  0.89
+                60     11.82      95.65    2.65  0.90
+rag_text_pt     30     10.43      95.65    1.16  0.88
+                60     11.82      95.65    2.58  0.89
+      ref              new   h    metric  mean_diff  n  n_lower      p
+0  cgm_pt  rag_per_text_pt  30      rmse     -0.236  7        6  0.078
+1  cgm_pt  rag_per_text_pt  30  rmse_low     -0.687  6        5  0.062
+2  cgm_pt  rag_per_text_pt  60      rmse     -0.336  7        5  0.078
+3  cgm_pt  rag_per_text_pt  60  rmse_low      0.059  6        3  1.000
+4  cgm_pt      rag_text_pt  30      rmse     -0.265  7        6  0.078
+5  cgm_pt      rag_text_pt  30  rmse_low     -0.405  6        5  0.219
+6  cgm_pt      rag_text_pt  60      rmse     -0.219  7        6  0.047
+7  cgm_pt      rag_text_pt  60  rmse_low      0.400  6        4  1.000

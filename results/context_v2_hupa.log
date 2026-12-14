@@ -1,0 +1,68 @@
+hupa: 25 patients, 101496 windows, 5 folds, 70902 distinct sentences
+fold 1/5 cgm_pt done
+fold 1/5 rag_pt done
+hupa: 25 patients, 101496 windows, 5 folds, 70902 distinct sentences
+fold 1/5 cgm_pt done
+hupa: 25 patients, 101496 windows, 5 folds, 70902 distinct sentences
+fold 1/5 cgm_pt done
+fold 1/5 rag_pt done
+fold 1/5 text_pt done
+fold 1/5 rag_text_pt done
+fold 1/5 num_pt done
+fold 2/5 cgm_pt done
+fold 2/5 rag_pt done
+fold 2/5 text_pt done
+fold 2/5 rag_text_pt done
+fold 2/5 num_pt done
+fold 3/5 cgm_pt done
+fold 3/5 rag_pt done
+fold 3/5 text_pt done
+fold 3/5 rag_text_pt done
+fold 3/5 num_pt done
+fold 4/5 cgm_pt done
+fold 4/5 rag_pt done
+fold 4/5 text_pt done
+fold 4/5 rag_text_pt done
+fold 4/5 num_pt done
+fold 5/5 cgm_pt done
+fold 5/5 rag_pt done
+fold 5/5 text_pt done
+fold 5/5 rag_text_pt done
+fold 5/5 num_pt done
+              rmse        rmse_low       
+h               30     60       30     60
+variant                                  
+cgm_pt       17.69  33.51     9.21  22.88
+num_pt       18.29  34.09     9.69  23.85
+rag_pt       17.48  33.00     9.42  22.99
+rag_text_pt  17.39  32.79     9.51  23.41
+text_pt      17.70  33.62     9.12  22.66
+                miss_pct  early_pct  fa_day   cov
+variant     h                                    
+cgm_pt      30     10.28      86.15    1.57  0.91
+            60     10.74      97.66    2.75  0.91
+num_pt      30     10.13      87.77    1.54  0.91
+            60     10.83      96.94    2.78  0.90
+rag_pt      30     10.20      86.15    1.55  0.91
+            60     10.81      97.12    2.83  0.91
+rag_text_pt 30     10.19      86.33    1.62  0.91
+            60     10.76      96.94    2.83  0.91
+text_pt     30     10.22      87.23    1.54  0.91
+            60     10.68      97.30    2.81  0.91
+       ref          new   h    metric  mean_diff   n  n_lower      p
+0   cgm_pt       num_pt  30      rmse      0.600  25        4  0.000
+1   cgm_pt       num_pt  30  rmse_low      0.484  24        7  0.049
+2   cgm_pt       num_pt  60      rmse      0.575  25        8  0.067
+3   cgm_pt       num_pt  60  rmse_low      0.963  24       11  0.317
+4   cgm_pt       rag_pt  30      rmse     -0.209  25       18  0.008
+5   cgm_pt       rag_pt  30  rmse_low      0.218  24       14  0.643
+6   cgm_pt       rag_pt  60      rmse     -0.514  25       20  0.000
+7   cgm_pt       rag_pt  60  rmse_low      0.107  24       12  0.663
+8   cgm_pt  rag_text_pt  30      rmse     -0.299  25       21  0.000
+9   cgm_pt  rag_text_pt  30  rmse_low      0.306  24        9  0.114
+10  cgm_pt  rag_text_pt  60      rmse     -0.720  25       22  0.000
+11  cgm_pt  rag_text_pt  60  rmse_low      0.528  24       10  0.143
+12  cgm_pt      text_pt  30      rmse      0.017  25       11  0.411
+13  cgm_pt      text_pt  30  rmse_low     -0.085  24       13  0.491
+14  cgm_pt      text_pt  60      rmse      0.104  25       11  0.339
+15  cgm_pt      text_pt  60  rmse_low     -0.225  24       14  0.241

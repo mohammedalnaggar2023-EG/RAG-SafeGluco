@@ -1,0 +1,14 @@
+,value
+cgm_pt_params,130636.0
+rag_text_pt_params,188270.0
+key_dim,19.0
+bytes_per_episode,124.0
+memory_kb_per_day_libre,11.625
+memory_kb_per_day_5min,34.875
+memory_mb_per_year_5min,12.4310302734375
+pop_bank_episodes,26327.0
+personal_bank_episodes_1yr,105120.0
+retrieval_ms_median,10.383293999893795
+forward_ms_median,3.6439870000322117
+sentence_encode_ms_median,50.40803700012475
+encoder_params,22713216.0

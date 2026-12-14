@@ -1,0 +1,17 @@
+base,h,cat,share
+cgm_pt,30,near miss (<80),0.5151515151515151
+cgm_pt,30,reached 80-99,0.393048128342246
+cgm_pt,30,meal eaten within 30 min,0.054367201426024955
+cgm_pt,30,nuisance (stayed >=100),0.0374331550802139
+cgm_pt,60,nuisance (stayed >=100),0.36265356265356263
+cgm_pt,60,reached 80-99,0.35331695331695334
+cgm_pt,60,near miss (<80),0.2176904176904177
+cgm_pt,60,meal eaten within 30 min,0.06633906633906633
+rag_text_pt,30,near miss (<80),0.48722627737226276
+rag_text_pt,30,reached 80-99,0.4251824817518248
+rag_text_pt,30,meal eaten within 30 min,0.05291970802919708
+rag_text_pt,30,nuisance (stayed >=100),0.03467153284671533
+rag_text_pt,60,reached 80-99,0.3756743501716528
+rag_text_pt,60,nuisance (stayed >=100),0.32810201078960277
+rag_text_pt,60,near miss (<80),0.23050514958312898
+rag_text_pt,60,meal eaten within 30 min,0.0657184894556155

@@ -1,0 +1,18 @@
+pretraining on 302510 windows from 187 patients
+  epoch 1: val loss 1.3081
+  epoch 2: val loss 1.2915
+  epoch 3: val loss 1.2849
+  epoch 4: val loss 1.2800
+  epoch 5: val loss 1.2749
+  epoch 6: val loss 1.2610
+  epoch 7: val loss 1.2727
+  epoch 8: val loss 1.2571
+  epoch 9: val loss 1.2712
+  epoch 10: val loss 1.2563
+  epoch 11: val loss 1.2549
+  epoch 12: val loss 1.2493
+  epoch 13: val loss 1.2509
+  epoch 14: val loss 1.2538
+  epoch 15: val loss 1.2586
+  epoch 16: val loss 1.2657
+saved

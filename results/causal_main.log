@@ -1,0 +1,39 @@
+hupa: 23 patients, 31635 windows, 5 folds, 26282 distinct sentences
+fold 1/5 cgm_pt done
+fold 1/5 rag_text_pt done
+fold 1/5 rag_pt done
+fold 2/5 cgm_pt done
+fold 2/5 rag_text_pt done
+fold 2/5 rag_pt done
+fold 3/5 cgm_pt done
+fold 3/5 rag_text_pt done
+fold 3/5 rag_pt done
+fold 4/5 cgm_pt done
+fold 4/5 rag_text_pt done
+fold 4/5 rag_pt done
+fold 5/5 cgm_pt done
+fold 5/5 rag_text_pt done
+fold 5/5 rag_pt done
+              rmse        rmse_low       
+h               30     60       30     60
+variant                                  
+cgm_pt       18.92  35.87     8.97  24.32
+rag_pt       18.60  35.13     8.92  24.12
+rag_text_pt  18.52  34.96     9.07  24.66
+                miss_pct  early_pct  fa_day   cov
+variant     h                                    
+cgm_pt      30     10.46      74.42    1.35  0.90
+            60     11.46      94.32    2.71  0.90
+rag_pt      30     10.44      76.61    1.39  0.91
+            60     11.13      94.32    2.69  0.90
+rag_text_pt 30     10.39      75.45    1.30  0.91
+            60     11.35      94.19    2.68  0.90
+      ref          new   h    metric  mean_diff   n  n_lower      p
+0  cgm_pt       rag_pt  30      rmse     -0.328  23       19  0.000
+1  cgm_pt       rag_pt  30  rmse_low     -0.050  23       12  0.665
+2  cgm_pt       rag_pt  60      rmse     -0.743  23       18  0.000
+3  cgm_pt       rag_pt  60  rmse_low     -0.203  23       13  0.893
+4  cgm_pt  rag_text_pt  30      rmse     -0.402  23       21  0.000
+5  cgm_pt  rag_text_pt  30  rmse_low      0.097  23       14  0.893
+6  cgm_pt  rag_text_pt  60      rmse     -0.913  23       21  0.000
+7  cgm_pt  rag_text_pt  60  rmse_low      0.338  23        9  0.200
