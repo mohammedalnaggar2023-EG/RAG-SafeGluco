@@ -4,6 +4,7 @@ title: "RAG-SafeGluco: personal episodic memory with a safety guarantee for gluc
 type: software
 version: 1.0.0
 license: MIT
+repository-code: "https://github.com/mohammedalnaggar2023-EG/RAG-SafeGluco"
 authors:
   - family-names: Elnagar
     given-names: Mohamad Khalil

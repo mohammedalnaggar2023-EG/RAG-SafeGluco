@@ -125,7 +125,7 @@ interpolated glucose points and the raw CGM source (and flags records with no CG
 - results/metabonet*.csv and figures/fig_metabonet_external.png (Supplementary Figure S2): MetaboNet external validation;
   metabonet_official_*.csv: models trained on MetaboNet's official training split (step 11c);
   metabonet_trained_*.csv: cross-fitted models (step 11b, robustness check)
-- CITATION.cff (license assumed MIT: confirm before release)
+- CITATION.cff: how to cite this code; LICENSE: MIT
 - results/context_v2/ (earlier HUPA run on the preprocessed files): withdrawn because of the interpolation leakage;
   kept only for the record
 
